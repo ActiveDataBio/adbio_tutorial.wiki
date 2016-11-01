@@ -2,7 +2,9 @@
 
 A heat map is a graphical representation of data where the individual values contained in a matrix are represented as colors. Following convention, colors are scaled blue to red representing low to high abundance of the measurement. See here or here for literature about heat maps in biological data analysis.
 
-[more info](https://en.wikipedia.org/wiki/Heat_map)
+* [More info about heat maps](https://en.wikipedia.org/wiki/Heat_map)
+
+* [Heat map tutorial](https://www.youtube.com/watch?v=EtSj7HxRE84&feature=youtu.be)
 
 ##What are the rows?
 
