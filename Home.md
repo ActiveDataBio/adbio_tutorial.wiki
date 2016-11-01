@@ -4,13 +4,14 @@ The Active Data Biology(adbio) is a visual analytic tool that allows data explor
 
 The Active Data Biology was created at the Pacific Northwest National Laboratory, using internal Laboratory Directed Research and Development funds (LDRD).
 
-###Tutorial Videos
-* [Overview tutorial](https://www.youtube.com/watch?v=RhxOYWDTzhA&feature=youtu.be)
-* [Heatmap tutorial](https://www.youtube.com/watch?v=EtSj7HxRE84&feature=youtu.be)
-* [Pathway tutorial](https://youtu.be/LU280SWWFUc)
+| Tutorial Videos | Presentations |
+|:--:|:--:|
+| [Overview tutorial](https://www.youtube.com/watch?v=RhxOYWDTzhA&feature=youtu.be) | [@SciData15](https://youtu.be/POC2-D3XtgU) |
+| [Heatmap tutorial](https://www.youtube.com/watch?v=EtSj7HxRE84&feature=youtu.be) |
+| [Pathway tutorial](https://youtu.be/LU280SWWFUc) |
 
-### Presentations
-* [@SciData15](https://youtu.be/POC2-D3XtgU)
+
+
 
 Active Data Biology is designed to run on [Chrome](http://chrome.com). However it may run on other browsers with no ill effect. If you encounter visual or technical issues on a different browser please try using [Chrome](http://chrome.com). If the issue remains please contact us about the issue. Please be specific when describing the problem and include screen shots if possible. Active Data Biology does not run on Internet Explorer(IE) because of several technologies that IE does not support.
 
