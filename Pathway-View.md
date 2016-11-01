@@ -2,7 +2,9 @@
 
 A biological pathway is a series of actions among molecules in a cell that leads to a certain product or a change in a cell. Such a pathway can trigger the assembly of new molecules, such as a fat or protein. Pathways can also turn genes on and off, or spur a cell to move. Some of the most common biological pathways are involved in metabolism, the regulation of gene expression and the transmission of signals.
 
-[more info](https://en.wikipedia.org/wiki/Biological_pathway)
+* [more info about pathways](https://en.wikipedia.org/wiki/Biological_pathway)
+
+* [Pathway tutorial](https://youtu.be/LU280SWWFUc)
 
 ##What are the red boxes?
 
