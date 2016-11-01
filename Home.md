@@ -1,3 +1,9 @@
 Welcome to the adbio_tutorial wiki!
 
-for developing new visualizations see [[creating a new visualization]]
+The Active Data Biology(adbio) is a visual analytic tool that allows data exploration within familiar biological contexts. The tool suite is focused on fluid navigation and easy collaboration with three main tools: Heatmap view, Pathway view, and the Canvas. Each tool displays project data in a different way and lets domain experts explore data within a visual context that is familiar and productive. The Active Data Biology is designed to be a shareable thought space. All data and analyses are versioned and backed at [Github](https://github.com).
+
+The Active Data Biology was created at the Pacific Northwest National Laboratory, using internal Laboratory Directed Research and Development funds (LDRD).
+
+Active Data Biology is designed to run on [Chrome](http://chrome.com). However it may run on other browsers with no ill effect. If you encounter visual or technical issues on a different browser please try using [Chrome](http://chrome.com). If the issue remains please contact us about the issue. Please be specific when describing the problem and include screen shots if possible. Active Data Biology does not run on Internet Explorer(IE) because of several technologies that IE does not support.
+
+For help developing new visualizations see [[creating a new visualization]]
