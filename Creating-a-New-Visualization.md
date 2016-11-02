@@ -1,3 +1,5 @@
+Currently we have two visualization tools that allow users to view data.
+
 #Accessing files from git using adbio:
 ##From javascript using rest call:
 Using jquery 
