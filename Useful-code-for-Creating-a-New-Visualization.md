@@ -62,7 +62,7 @@ There are many javascript and css files that need to be included.
 <script src="webjars/jquery-cookie/jquery.cookie.js"></script>
 <script src="webjars/Semantic-UI/semantic.min.js"></script>
 ```
-The first javascript to load is adbio.credentials.js
+Next  
 ```html
 <script src="js/adbio.credentials.js"></script>
 ```
