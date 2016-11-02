@@ -24,15 +24,17 @@ once finished use a web browser to connect to the server with ```localhost:8080`
 
 The other method is the same procedure as a developer
 ##Developer
-To develop new and interesting visualizations for Adbio there are a few things that need to be downloaded and installed before we start.
-*clone/fork the Adbio repository(link coming soon)
-*install Spring Tool Suite(STS)  
-*install R  
-*install java 8  
+The developer will contribute to the code base creating new and interesting visualizations, making the program faster, or in general making the code better. To develop there are a few things that need to be downloaded and installed before we start.
+
+* Clone/fork the Adbio repository(link coming soon)
+* Install [Spring Tool Suite(STS)](https://spring.io/tools/sts)
+* Install [R](https://www.r-project.org/)
+* Install [java 8](http://www.oracle.com/technetwork/java/javase/downloads/jdk8-downloads-2133151.html)
 
 Next we need to setup the environment and import the project to STS.  
-Load STS -> click file -> import -> Gradle (STS) Project -> next -> choose the root folder that you placed Adbio repository -> click build model, after that the project should be populated and selected, finally click finish.
+Load STS -> click file -> import -> Gradle (STS) Project -> click next -> choose the root folder that you placed Adbio repository -> click build model, after that the project should be populated and selected, finally click finish.
 
-To run click the play button on the tool bar -> select java application -> AdbioSpringBootApplication - com.pnnl.adbio -> ok
+To run click the play button on the tool bar -> select java application -> select AdbioSpringBootApplication - com.pnnl.adbio -> click ok  
+After the first time clicking play button will start the server without any additional steps
 
 To access the server use a web browser with ```localhost:8080``` in the address bar.
