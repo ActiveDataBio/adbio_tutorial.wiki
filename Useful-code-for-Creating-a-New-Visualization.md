@@ -1,4 +1,4 @@
-Currently we have two visualization tools that allow users to view data.
+Currently we have two visualization tools that allow users to view data. Both of these views access data and the display it as a web page. Fundamentally each visualization will have to do these two things. Because all the projects use git repositories to store and version the data, accessing git is very important. Like wise there are some JavaScript files that must be included in any new html pages see [Creating Hew Html Pages](#htmlPage).
 
 #Accessing files from git using adbio:
 ##From javascript using rest call:
@@ -25,7 +25,6 @@ $.ajax({
 var jsonData = JSON.parse(data);
 ```
 
-
 ##From java
 
 ```java
@@ -42,9 +41,6 @@ File f = repo.getFile("name of file","path to local git repository");
 
 If file not found f will be null, otherwise it will be a file descriptor for the file.
 
-
-
-
 To create a file
 ```java
 ADBioRepository repo = new AdBioRepository(new File(<path to repository>));
@@ -55,7 +51,7 @@ repo.addFile(f.getName(),subPath,CredentialsProvider,message);
 ```createFile``` function will create the file locally with the sub path being folders in ```<path to repository>```. ```name``` is the name for the file you want to create. ```addFile``` function  adds the file to the repository. It requires a CredentialsProvider from JGit because it will push the file to the git repository.
 
 
-#Creating new Html pages
+# <a name="htmlPage"></a>Creating New Html Pages
 
 The first javascript to load is adbio.credentials.js
 ```html
