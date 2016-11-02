@@ -1,4 +1,4 @@
-Currently we have two visualization tools that allow users to view data. Both of these views access data and the display it as a web page. Fundamentally each visualization will have to do these two things. Because all the projects use git repositories to store and version the data, accessing git is very important. Like wise there are some JavaScript files that must be included in any new html pages see [Creating Hew Html Pages](#htmlPage).
+Currently we have two visualization tools that allow users to view data. Both of these views access data and then display it as a web page. Fundamentally each visualization will have to do these two things. Because all the projects use git repositories to store and version the data, accessing git is very important. Like wise there are some JavaScript files that must be included in any new html pages see [Creating Hew Html Pages](#htmlPage).
 
 #Accessing files from git using adbio:
 ##From javascript using rest call:
@@ -52,7 +52,16 @@ repo.addFile(f.getName(),subPath,CredentialsProvider,message);
 
 
 # <a name="htmlPage"></a>Creating New Html Pages
+There are many javascript and css files that need to be included.  
+```
+<!-- Style sheets -->
+<link rel="stylesheet" href="webjars/Semantic-UI/semantic.min.css">
 
+<!-- Scripts -->
+<script src="webjars/jquery/jquery.min.js"></script>
+<script src="webjars/jquery-cookie/jquery.cookie.js"></script>
+<script src="webjars/Semantic-UI/semantic.min.js"></script>
+```
 The first javascript to load is adbio.credentials.js
 ```html
 <script src="js/adbio.credentials.js"></script>
