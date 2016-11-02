@@ -53,7 +53,7 @@ repo.addFile(f.getName(),subPath,CredentialsProvider,message);
 
 # <a name="htmlPage"></a>Creating New Html Pages
 There are many javascript and css files that need to be included.  
-```
+```html
 <!-- Style sheets -->
 <link rel="stylesheet" href="webjars/Semantic-UI/semantic.min.css">
 
