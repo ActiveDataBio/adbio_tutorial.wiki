@@ -30,7 +30,7 @@ The developer will contribute to the code base creating new and interesting visu
 * Install [R](https://www.r-project.org/)
 * Install [java 8](http://www.oracle.com/technetwork/java/javase/downloads/jdk8-downloads-2133151.html)
 
-Next we need to setup the environment and import the project to STS.  
+Next we need to setup the environment and import the project to STS.  <img align="right" src="https://github.com/ActiveDataBio/adbio_tutorial/blob/master/wiki/images/stsMenu.gif" height="256"></img>
 After loading STS -> click file -> click import -> choose Gradle (STS) Project -> click next -> choose the root folder that you placed Adbio repository -> click build model, after that the project should be populated and selected, finally click finish.
 
 To run click the play button on the tool bar -> select java application -> select AdbioSpringBootApplication - com.pnnl.adbio -> click ok  
