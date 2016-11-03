@@ -12,9 +12,8 @@ Each git host will need a line starting with ```repo```. The json has 3 properti
 
 ###Run
 The first method for running the Adbio is to use Docker. This requires Windows version greater than 7, Linux, or IOS. Install [Docker](https://www.docker.com/)  
-Download the Adbio Docker image(link coming soon
+Download the Adbio Docker image(link coming soon)  
 From the command line run:
-
 (subject to change)
 ```
 docker build <path to docker image>
@@ -32,9 +31,9 @@ The developer will contribute to the code base creating new and interesting visu
 * Install [java 8](http://www.oracle.com/technetwork/java/javase/downloads/jdk8-downloads-2133151.html)
 
 Next we need to setup the environment and import the project to STS.  
-Load STS -> click file -> import -> Gradle (STS) Project -> click next -> choose the root folder that you placed Adbio repository -> click build model, after that the project should be populated and selected, finally click finish.
+After loading STS -> click file -> click import -> choose Gradle (STS) Project -> click next -> choose the root folder that you placed Adbio repository -> click build model, after that the project should be populated and selected, finally click finish.
 
 To run click the play button on the tool bar -> select java application -> select AdbioSpringBootApplication - com.pnnl.adbio -> click ok  
-After the first time clicking play button will start the server without any additional steps
+After the first time clicking the play button the server will start without any additional steps.
 
-To access the server use a web browser with ```localhost:8080``` in the address bar.
+To access the server use a web browser with ```localhost:8080``` in the address bar. Others on the same network can access by using ```<computer name and domain or ip of host computer>:8080```.
