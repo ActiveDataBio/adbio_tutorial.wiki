@@ -11,8 +11,10 @@ repo={"host":"https://github.com"\,"repos":["ActiveDataBio/ADB-User-Study.git"\,
 Each git host will need a line starting with ```repo```. The json has 3 properties host,repos, and api. The host is git host, repos is an array of strings that represent the path to the git file for the repository. Api is how to access the api for the host.
 
 ###Run
-The first method for running the Adbio is to use Docker. This requires Windows version greater than 7, Linux, or IOS. Install [Docker](https://www.docker.com/)  
-Download the Adbio Docker image(link coming soon)  
+The first method for running the Adbio is to use Docker. This requires Windows version greater than 7, Linux, or IOS.
+* Install [Docker](https://www.docker.com/)  
+* Download the Adbio Docker image(link coming soon)
+
 From the command line run:
 (subject to change)
 ```
