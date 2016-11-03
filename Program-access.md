@@ -1,4 +1,4 @@
-#Using Adbio(images coming soon)
+#Using Adbio
 
 ##Host
 The host of Adbio will be responsible for setting up the repo.properties file and running the server. There are a couple of ways to run the server. The first is using docker, the other is cloning the Adbio repository.(link coming soon)
