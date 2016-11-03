@@ -12,7 +12,7 @@ Each git host will need a line starting with ```repo```. The json has 3 properti
 
 ###Run
 The first method for running the Adbio is to use Docker. This requires Windows version greater than 7, Linux, or IOS.
-* Install [Docker](https://www.docker.com/)  
+* Download and Install [Docker](https://www.docker.com/)  
 * Download the Adbio Docker image(link coming soon)
 
 From the command line run:
